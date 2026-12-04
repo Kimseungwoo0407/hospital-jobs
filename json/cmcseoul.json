@@ -1,7 +1,7 @@
 [
   {
     "title": "진행중\n혈액내과 입원전담전문의 임상교수 신규채용",
-    "start_dt": "2026-12-03T09:00+09:00",
+    "start_dt": "2026-12-04T09:00+09:00",
     "end_dt": null,
     "dday": null,
     "status": "진행중",
@@ -11,7 +11,7 @@
   },
   {
     "title": "진행중\n내과 응급실 전담 전문의(촉탁의) 모집",
-    "start_dt": "2026-12-03T09:00+09:00",
+    "start_dt": "2026-12-04T09:00+09:00",
     "end_dt": null,
     "dday": null,
     "status": "진행중",
@@ -21,7 +21,7 @@
   },
   {
     "title": "진행중\n서울성모병원 응급의학과(응급의료센터) 당직의 초빙공고",
-    "start_dt": "2026-12-03T09:00+09:00",
+    "start_dt": "2026-12-04T09:00+09:00",
     "end_dt": null,
     "dday": null,
     "status": "진행중",
@@ -31,7 +31,7 @@
   },
   {
     "title": "진행중\n전진상의원 파견 진료전문의 모집 공고",
-    "start_dt": "2026-12-03T09:00+09:00",
+    "start_dt": "2026-12-04T09:00+09:00",
     "end_dt": null,
     "dday": null,
     "status": "진행중",
@@ -260,6 +260,16 @@
     "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551324?p=3&s=12&q=%7B%7D"
   },
   {
+    "title": "진행중\n2027년도 정규약사 공개채용 최종합격자 안내",
+    "start_dt": "2027-02-27T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-85",
+    "status": "진행중",
+    "recu_idx": "551421",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551421?p=3&s=12&q=%7B%7D"
+  },
+  {
     "title": "진행중\n사회사업직(사회사업팀/수련과정) 공개채용 최종합격자 안내",
     "start_dt": "2027-02-27T09:00+09:00",
     "end_dt": null,
@@ -271,7 +281,7 @@
   },
   {
     "title": "진행중\n채용 서류 반환에 관한 안내",
-    "start_dt": "2026-12-03T09:00+09:00",
+    "start_dt": "2026-12-04T09:00+09:00",
     "end_dt": null,
     "dday": null,
     "status": "진행중",

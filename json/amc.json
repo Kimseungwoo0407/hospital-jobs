@@ -1,18 +1,9 @@
 [
   {
-    "title": "2027년 상반기 레지던트 1년차 모집",
-    "start_dt": "2026-11-25T09:00:00+09:00",
-    "end_dt": "2026-12-04T17:00:00+09:00",
-    "dday": "D-0",
-    "recu_idx": "5570",
-    "announce_sn": "20260453",
-    "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5570&announceSn=20260453"
-  },
-  {
     "title": "서울아산병원 진료교수 초빙",
     "start_dt": "2026-11-10T18:00:00+09:00",
     "end_dt": "2026-12-06T18:00:00+09:00",
-    "dday": "D-2",
+    "dday": "D-1",
     "recu_idx": "5547",
     "announce_sn": "20260430",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5547&announceSn=20260430"
@@ -21,7 +12,7 @@
     "title": "서울아산병원 입원전담전문의(Hospitalist) 초빙",
     "start_dt": "2026-11-10T18:00:00+09:00",
     "end_dt": "2026-12-06T18:00:00+09:00",
-    "dday": "D-2",
+    "dday": "D-1",
     "recu_idx": "5548",
     "announce_sn": "20260431",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5548&announceSn=20260431"
@@ -66,7 +57,7 @@
     "title": "2027년 상반기 의사직(겸직교수) 모집",
     "start_dt": "2026-11-27T10:00:00+09:00",
     "end_dt": "2026-12-07T17:00:00+09:00",
-    "dday": "D-3",
+    "dday": "D-2",
     "recu_idx": "5559",
     "announce_sn": "20260442",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5559&announceSn=20260442"
@@ -75,7 +66,7 @@
     "title": "2027년 상반기 의사직(임상교수,임상전임강사) 모집",
     "start_dt": "2026-11-27T10:00:00+09:00",
     "end_dt": "2026-12-07T17:00:00+09:00",
-    "dday": "D-3",
+    "dday": "D-2",
     "recu_idx": "5560",
     "announce_sn": "20260446",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5560&announceSn=20260446"
@@ -84,7 +75,7 @@
     "title": "건강증진센터(영상의학과) 건진교수 초빙",
     "start_dt": "2026-11-27T10:00:00+09:00",
     "end_dt": "2026-12-07T17:00:00+09:00",
-    "dday": "D-3",
+    "dday": "D-2",
     "recu_idx": "5561",
     "announce_sn": "20260443",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5561&announceSn=20260443"
@@ -93,7 +84,7 @@
     "title": "정신건강의학과 특수전문학자 초빙",
     "start_dt": "2026-11-27T10:00:00+09:00",
     "end_dt": "2026-12-07T17:00:00+09:00",
-    "dday": "D-3",
+    "dday": "D-2",
     "recu_idx": "5562",
     "announce_sn": "20260444",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5562&announceSn=20260444"
@@ -102,7 +93,7 @@
     "title": "핵의학과 특수전문학자 초빙",
     "start_dt": "2026-11-27T10:00:00+09:00",
     "end_dt": "2026-12-07T17:00:00+09:00",
-    "dday": "D-3",
+    "dday": "D-2",
     "recu_idx": "5563",
     "announce_sn": "20260445",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5563&announceSn=20260445"

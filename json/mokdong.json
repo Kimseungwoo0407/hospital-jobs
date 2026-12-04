@@ -1,5 +1,17 @@
 [
   {
+    "title": "[목동병원] 2027년도 이대목동병원 치과 전공의(레지던트1년차) 모집 합격자 공고",
+    "start_dt": "2026-12-04T10:30:00+09:00",
+    "end_dt": "2026-12-24T11:00:00+09:00",
+    "dday": "D-20",
+    "detail_url": "https://mokdong.eumc.ac.kr/view.do?bbs_no=31911&pageIndex=1&searchWord=&bid_status=I",
+    "raw_lines": [
+      "D-20",
+      "[목동병원] 2027년도 이대목동병원 치과 전공의(레지던트1년차) 모집 합격자 공고",
+      "2026-12-04 10:30:00 ~ 2026-12-24 11:00:00"
+    ]
+  },
+  {
     "title": "[목동병원] 2027년도 이대목동병원 전임의사(fellow) 초빙 공고",
     "start_dt": "2026-12-02T10:00:00+09:00",
     "end_dt": "2026-12-24T17:00:00+09:00",
@@ -100,7 +112,7 @@
     "start_dt": "2026-11-11T00:00:00+09:00",
     "end_dt": "2026-12-10T00:00:00+09:00",
     "dday": "D-6",
-    "detail_url": "https://mokdong.eumc.ac.kr/view.do?bbs_no=31704&pageIndex=1&searchWord=&bid_status=I",
+    "detail_url": "https://mokdong.eumc.ac.kr/view.do?bbs_no=31704&pageIndex=2&searchWord=&bid_status=I",
     "raw_lines": [
       "D-6",
       "[목동병원] 약제팀 약사 공개채용 공고(야간)",
