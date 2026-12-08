@@ -1,114 +1,100 @@
 [
   {
+    "title": "계약직 신입직원 [한방조제팀 한약사] 공개채용 모집공고",
+    "start_dt": "2026-12-07T00:00:00+09:00",
+    "end_dt": "2026-12-13T23:59:00+09:00",
+    "dday": "D-5",
+    "detail_url": "https://recruit.incruit.com/khmc/job/2612070014"
+  },
+  {
     "title": "계약직 신입직원 [안과 간호사] 공개채용 모집공고",
     "start_dt": "2026-12-07T00:00:00+09:00",
     "end_dt": "2026-12-13T23:59:00+09:00",
-    "dday": "D-6",
+    "dday": "D-5",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612070010"
   },
   {
     "title": "계약직 신입직원 [조제팀 조무기사] 공개채용 모집공고",
     "start_dt": "2026-12-07T00:00:00+09:00",
     "end_dt": "2026-12-13T23:59:00+09:00",
-    "dday": "D-6",
+    "dday": "D-5",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612070007"
   },
   {
     "title": "계약직 신입직원 [건강증진센터 오전근무 조무기사] 공개채용 모집공고",
     "start_dt": "2026-12-07T00:00:00+09:00",
     "end_dt": "2026-12-13T23:59:00+09:00",
-    "dday": "D-6",
+    "dday": "D-5",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612070006"
   },
   {
     "title": "계약직 신입직원 [치주과 치과위생사] 공개채용 모집공고",
     "start_dt": "2026-12-04T00:00:00+09:00",
     "end_dt": "2026-12-10T23:59:00+09:00",
-    "dday": "D-3",
+    "dday": "D-2",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612040012"
   },
   {
     "title": "계약직 신입직원 [호흡기알레르기내과전담 간호사] 공개채용 모집",
     "start_dt": "2026-12-04T00:00:00+09:00",
     "end_dt": "2026-12-10T23:59:00+09:00",
-    "dday": "D-3",
+    "dday": "D-2",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612040006"
   },
   {
     "title": "2027학년도 경희대학교치과병원 치과의사전공의(레지던트 1년차) 추가모집 선발 공고",
     "start_dt": "2026-12-07T00:00:00+09:00",
     "end_dt": "2026-12-09T17:00:00+09:00",
-    "dday": "D-2",
+    "dday": "D-1",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612040002"
   },
   {
     "title": "계약직 신입직원 [시설관리팀 승강기기사] 공개채용 모집공고",
     "start_dt": "2026-12-03T00:00:00+09:00",
     "end_dt": "2026-12-09T23:59:00+09:00",
-    "dday": "D-2",
+    "dday": "D-1",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612030005"
   },
   {
     "title": "계약직 신입직원 [경희대학교병원 심장내과 간호사] 공개채용 모집공고",
     "start_dt": "2026-12-03T00:00:00+09:00",
     "end_dt": "2026-12-09T23:59:00+09:00",
-    "dday": "D-2",
+    "dday": "D-1",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612030003"
   },
   {
     "title": "계약직 신입직원 [영양팀 임상영양사] 공개채용 모집공고",
     "start_dt": "2026-12-03T00:00:00+09:00",
     "end_dt": "2026-12-09T23:59:00+09:00",
-    "dday": "D-2",
+    "dday": "D-1",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612030002"
   },
   {
     "title": "계약직 신입직원 [건강증진센터 오전근무 방사선사] 공개채용 모집공고",
     "start_dt": "2026-12-02T00:00:00+09:00",
     "end_dt": "2026-12-08T23:59:00+09:00",
-    "dday": "D-1",
+    "dday": "D-0",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612020010"
   },
   {
     "title": "계약직 신입직원 [조제팀 격주 근무 주말(토) / 파트타임 약사] 공개채용 모집공고",
     "start_dt": "2026-12-02T00:00:00+09:00",
     "end_dt": "2026-12-08T23:59:00+09:00",
-    "dday": "D-1",
+    "dday": "D-0",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612020009"
   },
   {
     "title": "계약직 신입직원 [간호본부 조무사] 공개채용 모집공고",
     "start_dt": "2026-12-02T00:00:00+09:00",
     "end_dt": "2026-12-13T23:59:00+09:00",
-    "dday": "D-6",
+    "dday": "D-5",
     "detail_url": "https://recruit.incruit.com/khmc/job/2612020002"
   },
   {
     "title": "계약직 신입직원 [원무팀 사무직] 공개채용 모집공고",
     "start_dt": "2026-12-02T00:00:00+09:00",
     "end_dt": "2026-12-08T23:59:00+09:00",
-    "dday": "D-1",
-    "detail_url": "https://recruit.incruit.com/khmc/job/2612020001"
-  },
-  {
-    "title": "계약직 신입직원[총무팀(보안서비스반) 보안요원] 공개채용 모집",
-    "start_dt": "2026-12-01T00:00:00+09:00",
-    "end_dt": "2026-12-07T23:59:00+09:00",
     "dday": "D-0",
-    "detail_url": "https://recruit.incruit.com/khmc/job/2612010012"
-  },
-  {
-    "title": "2027학년도 경희대학교한방병원 전공의(전문수련의) 선발 공고",
-    "start_dt": "2026-11-30T00:00:00+09:00",
-    "end_dt": "2026-12-08T15:00:00+09:00",
-    "dday": "D-1",
-    "detail_url": "https://recruit.incruit.com/khmc/job/2611170019"
-  },
-  {
-    "title": "2027학년도 경희대학교한방병원 전공의(일반수련의) 선발 공고",
-    "start_dt": "2026-11-30T00:00:00+09:00",
-    "end_dt": "2026-12-08T15:00:00+09:00",
-    "dday": "D-1",
-    "detail_url": "https://recruit.incruit.com/khmc/job/2611170016"
+    "detail_url": "https://recruit.incruit.com/khmc/job/2612020001"
   }
 ]
