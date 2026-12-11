@@ -1,10 +1,18 @@
 [
   {
+    "title": "[연구계약직]<국가 통합 바이오 빅데이터 구축 사업>국책과제 단시간 연구원 채용",
+    "period_text": "2026-12-11 12:11 ~ 2026-12-20 23:59",
+    "start_dt": "2026-12-11T12:11:00+09:00",
+    "end_dt": "2026-12-20T23:59:00+09:00",
+    "status_text": "D-9",
+    "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1518"
+  },
+  {
     "title": "[계약직] 외래간호팀 내과 간호사 채용",
     "period_text": "2026-12-09 08:00 ~ 2026-12-14 23:59",
     "start_dt": "2026-12-09T08:00:00+09:00",
     "end_dt": "2026-12-14T23:59:00+09:00",
-    "status_text": "D-4",
+    "status_text": "D-3",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1517"
   },
   {
@@ -12,7 +20,7 @@
     "period_text": "2026-12-09 08:00 ~ 2026-12-15 23:59",
     "start_dt": "2026-12-09T08:00:00+09:00",
     "end_dt": "2026-12-15T23:59:00+09:00",
-    "status_text": "D-5",
+    "status_text": "D-4",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1516"
   },
   {
@@ -20,7 +28,7 @@
     "period_text": "2026-12-08 08:00 ~ 2026-12-14 23:59",
     "start_dt": "2026-12-08T08:00:00+09:00",
     "end_dt": "2026-12-14T23:59:00+09:00",
-    "status_text": "D-4",
+    "status_text": "D-3",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1515"
   },
   {
@@ -28,7 +36,7 @@
     "period_text": "2026-12-07 15:00 ~ 2026-12-14 23:59",
     "start_dt": "2026-12-07T15:00:00+09:00",
     "end_dt": "2026-12-14T23:59:00+09:00",
-    "status_text": "D-4",
+    "status_text": "D-3",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1514"
   },
   {
@@ -36,7 +44,7 @@
     "period_text": "2026-12-04 10:00 ~ 2026-12-13 23:59",
     "start_dt": "2026-12-04T10:00:00+09:00",
     "end_dt": "2026-12-13T23:59:00+09:00",
-    "status_text": "D-3",
+    "status_text": "D-2",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1513"
   }
 ]
