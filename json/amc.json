@@ -1,27 +1,9 @@
 [
   {
-    "title": "소화기내시경팀 기능직(조무) 모집",
-    "start_dt": "2026-12-09T11:00:00+09:00",
-    "end_dt": "2026-12-14T23:00:00+09:00",
-    "dday": "D-0",
-    "recu_idx": "5598",
-    "announce_sn": "20260478",
-    "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5598&announceSn=20260478"
-  },
-  {
-    "title": "재활의학팀 물리치료사 모집",
-    "start_dt": "2026-12-08T15:00:00+09:00",
-    "end_dt": "2026-12-14T23:00:00+09:00",
-    "dday": "D-0",
-    "recu_idx": "5597",
-    "announce_sn": "20260477",
-    "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5597&announceSn=20260477"
-  },
-  {
     "title": "[모집연장]디자인콘텐츠팀 사무직(전산) 모집",
     "start_dt": "2026-12-03T12:00:00+09:00",
     "end_dt": "2026-12-17T23:00:00+09:00",
-    "dday": "D-3",
+    "dday": "D-1",
     "recu_idx": "5584",
     "announce_sn": "20260467",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5584&announceSn=20260467"
@@ -30,16 +12,43 @@
     "title": "건진운영팀 기능직(조무) 모집",
     "start_dt": "2026-12-14T09:00:00+09:00",
     "end_dt": "2026-12-20T23:00:00+09:00",
-    "dday": "D-6",
+    "dday": "D-4",
     "recu_idx": "5599",
     "announce_sn": "20260479",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5599&announceSn=20260479"
   },
   {
+    "title": "소아청소년과 사무직 모집",
+    "start_dt": "2026-12-15T14:00:00+09:00",
+    "end_dt": "2026-12-21T23:00:00+09:00",
+    "dday": "D-5",
+    "recu_idx": "5607",
+    "announce_sn": "20260486",
+    "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5607&announceSn=20260486"
+  },
+  {
+    "title": "건진운영팀 간호사 모집",
+    "start_dt": "2026-12-15T12:00:00+09:00",
+    "end_dt": "2026-12-21T23:00:00+09:00",
+    "dday": "D-5",
+    "recu_idx": "5605",
+    "announce_sn": "20260485",
+    "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5605&announceSn=20260485"
+  },
+  {
+    "title": "병리팀 임상병리사 모집",
+    "start_dt": "2026-12-15T11:00:00+09:00",
+    "end_dt": "2026-12-21T23:00:00+09:00",
+    "dday": "D-5",
+    "recu_idx": "5604",
+    "announce_sn": "20260484",
+    "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5604&announceSn=20260484"
+  },
+  {
     "title": "보안관리팀 기능직(보안원) 모집",
     "start_dt": "2026-12-14T17:00:00+09:00",
     "end_dt": "2026-12-21T23:00:00+09:00",
-    "dday": "D-7",
+    "dday": "D-5",
     "recu_idx": "5603",
     "announce_sn": "20260483",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5603&announceSn=20260483"
@@ -48,7 +57,7 @@
     "title": "영상의학팀(MR) 방사선사 모집",
     "start_dt": "2026-12-14T16:30:00+09:00",
     "end_dt": "2026-12-21T23:00:00+09:00",
-    "dday": "D-7",
+    "dday": "D-5",
     "recu_idx": "5601",
     "announce_sn": "20260481",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5601&announceSn=20260481"
@@ -57,16 +66,25 @@
     "title": "영상의학팀(일반촬영) 방사선사 모집",
     "start_dt": "2026-12-14T16:00:00+09:00",
     "end_dt": "2026-12-21T23:00:00+09:00",
-    "dday": "D-7",
+    "dday": "D-5",
     "recu_idx": "5600",
     "announce_sn": "20260480",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5600&announceSn=20260480"
   },
   {
+    "title": "건진운영팀 건강운동관리사 모집",
+    "start_dt": "2026-12-15T14:00:00+09:00",
+    "end_dt": "2026-12-27T23:00:00+09:00",
+    "dday": "D-11",
+    "recu_idx": "5606",
+    "announce_sn": "20260482",
+    "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5606&announceSn=20260482"
+  },
+  {
     "title": "산부인과 외래 초음파 방사선사 채용",
     "start_dt": "2026-12-14T10:00:00+09:00",
     "end_dt": "2026-12-27T23:00:00+09:00",
-    "dday": "D-13",
+    "dday": "D-11",
     "recu_idx": "5596",
     "announce_sn": "20260476",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5596&announceSn=20260476"
@@ -75,7 +93,7 @@
     "title": "서울아산병원 입원전담전문의(Hospitalist) 초빙",
     "start_dt": "2026-12-08T12:00:00+09:00",
     "end_dt": "2027-01-03T18:00:00+09:00",
-    "dday": "D-19",
+    "dday": "D-18",
     "recu_idx": "5595",
     "announce_sn": "20260474",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5595&announceSn=20260474"
@@ -84,7 +102,7 @@
     "title": "서울아산병원 진료교수 초빙",
     "start_dt": "2026-12-08T12:00:00+09:00",
     "end_dt": "2027-01-03T18:00:00+09:00",
-    "dday": "D-19",
+    "dday": "D-18",
     "recu_idx": "5594",
     "announce_sn": "20260475",
     "detail_url": "https://recruit.amc.seoul.kr/recruit/career/view.do?recuIdx=5594&announceSn=20260475"
