@@ -1,7 +1,7 @@
 [
   {
     "title": "진행중\n혈액내과 입원전담전문의 임상교수 신규채용",
-    "start_dt": "2026-12-19T09:00+09:00",
+    "start_dt": "2026-12-20T09:00+09:00",
     "end_dt": null,
     "dday": null,
     "status": "진행중",
@@ -11,7 +11,7 @@
   },
   {
     "title": "진행중\n내과 응급실 전담 전문의(촉탁의) 모집",
-    "start_dt": "2026-12-19T09:00+09:00",
+    "start_dt": "2026-12-20T09:00+09:00",
     "end_dt": null,
     "dday": null,
     "status": "진행중",
@@ -21,7 +21,7 @@
   },
   {
     "title": "진행중\n서울성모병원 응급의학과(응급의료센터) 당직의 초빙공고",
-    "start_dt": "2026-12-19T09:00+09:00",
+    "start_dt": "2026-12-20T09:00+09:00",
     "end_dt": null,
     "dday": null,
     "status": "진행중",
@@ -31,13 +31,83 @@
   },
   {
     "title": "진행중\n전진상의원 파견 진료전문의 모집 공고",
-    "start_dt": "2026-12-19T09:00+09:00",
+    "start_dt": "2026-12-20T09:00+09:00",
     "end_dt": null,
     "dday": null,
     "status": "진행중",
     "recu_idx": "525034",
     "announce_sn": null,
     "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/525034?p=1&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n보건의료정보관리직(외래원무팀) 공개채용 서류전형 합격자 안내",
+    "start_dt": "2026-12-20T09:00+09:00",
+    "end_dt": null,
+    "dday": null,
+    "status": "진행중",
+    "recu_idx": "551842",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551842?p=1&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n2027년도 전공약사 공개채용 인성검사 합격자 안내",
+    "start_dt": "2026-12-20T09:00+09:00",
+    "end_dt": null,
+    "dday": null,
+    "status": "진행중",
+    "recu_idx": "551838",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551838?p=1&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n병원지원직(병리팀/계약직) 공개채용 서류전형 합격자 안내",
+    "start_dt": "2026-12-20T09:00+09:00",
+    "end_dt": null,
+    "dday": null,
+    "status": "진행중",
+    "recu_idx": "551834",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551834?p=1&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n임상심리직(정신건강의학과/수련과정) 필기시험 합격자 안내",
+    "start_dt": "2026-12-20T09:00+09:00",
+    "end_dt": null,
+    "dday": null,
+    "status": "진행중",
+    "recu_idx": "551775",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551775?p=1&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n[상시모집]병원지원직(간호행정교육팀/계약직) 공개채용 최종합격자 안내",
+    "start_dt": "2026-12-20T09:00+09:00",
+    "end_dt": null,
+    "dday": null,
+    "status": "진행중",
+    "recu_idx": "551742",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551742?p=1&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n간호직(PI팀) 인성검사 합격자 안내 및 AI직무역량검사 응시 안내",
+    "start_dt": "2026-12-20T09:00+09:00",
+    "end_dt": null,
+    "dday": null,
+    "status": "진행중",
+    "recu_idx": "551734",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551734?p=1&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n방사선직(영상의학팀) 인성검사 합격자 안내 및 AI직무역량검사 응시 안내",
+    "start_dt": "2026-12-20T09:00+09:00",
+    "end_dt": null,
+    "dday": null,
+    "status": "진행중",
+    "recu_idx": "551718",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551718?p=1&s=12&q=%7B%7D"
   },
   {
     "title": "진행중\n임상병리직(병리팀/계약직) 공개채용",
@@ -50,73 +120,193 @@
     "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551679?p=1&s=12&q=%7B%7D"
   },
   {
-    "title": "진행중\n보건의료정보관리직(외래원무팀) 공개채용 서류전형 합격자 안내",
+    "title": "진행중\n방사선직(방사선종양학팀/계약직) 인성검사 합격자 안내",
     "start_dt": "2026-12-20T09:00+09:00",
     "end_dt": null,
-    "dday": "D-1",
+    "dday": null,
     "status": "진행중",
-    "recu_idx": "551842",
+    "recu_idx": "551611",
     "announce_sn": null,
-    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551842?p=1&s=12&q=%7B%7D"
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551611?p=2&s=12&q=%7B%7D"
   },
   {
-    "title": "진행중\n2027년도 전공약사 공개채용 인성검사 합격자 안내",
+    "title": "진행중\n병원지원직(수술간호팀/계약직) 공개채용",
     "start_dt": "2026-12-20T09:00+09:00",
     "end_dt": null,
-    "dday": "D-1",
+    "dday": null,
     "status": "진행중",
-    "recu_idx": "551838",
+    "recu_idx": "551568",
     "announce_sn": null,
-    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551838?p=1&s=12&q=%7B%7D"
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551568?p=2&s=12&q=%7B%7D"
   },
   {
-    "title": "진행중\n병원지원직(병리팀/계약직) 공개채용 서류전형 합격자 안내",
+    "title": "진행중\n[상시모집] 병원지원직(간호행정교육팀/계약직) 공개채용",
     "start_dt": "2026-12-20T09:00+09:00",
     "end_dt": null,
-    "dday": "D-1",
+    "dday": null,
     "status": "진행중",
-    "recu_idx": "551834",
+    "recu_idx": "551567",
     "announce_sn": null,
-    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551834?p=1&s=12&q=%7B%7D"
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551567?p=2&s=12&q=%7B%7D"
   },
   {
-    "title": "진행중\n임상심리직(정신건강의학과/수련과정) 필기시험 합격자 안내",
+    "title": "진행중\n[상시모집] 외래간호직(간호행정교육팀/계약직) 공개채용",
     "start_dt": "2026-12-20T09:00+09:00",
     "end_dt": null,
-    "dday": "D-1",
+    "dday": null,
     "status": "진행중",
-    "recu_idx": "551775",
+    "recu_idx": "551566",
     "announce_sn": null,
-    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551775?p=1&s=12&q=%7B%7D"
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551566?p=2&s=12&q=%7B%7D"
   },
   {
-    "title": "진행중\n[상시모집]병원지원직(간호행정교육팀/계약직) 공개채용 최종합격자 안내",
-    "start_dt": "2026-12-20T09:00+09:00",
+    "title": "진행중\n보건의료정보관리직(의무기록팀/계약직) 공개채용 최종합격자 안내",
+    "start_dt": "2026-12-21T09:00+09:00",
     "end_dt": null,
     "dday": "D-1",
     "status": "진행중",
-    "recu_idx": "551742",
+    "recu_idx": "551835",
     "announce_sn": null,
-    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551742?p=1&s=12&q=%7B%7D"
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551835?p=2&s=12&q=%7B%7D"
   },
   {
-    "title": "진행중\n간호직(PI팀) 인성검사 합격자 안내 및 AI직무역량검사 응시 안내",
-    "start_dt": "2026-12-20T09:00+09:00",
+    "title": "진행중\n간호직(영상의학팀/계약직) 공개채용 최종합격자 안내",
+    "start_dt": "2026-12-21T09:00+09:00",
     "end_dt": null,
     "dday": "D-1",
     "status": "진행중",
-    "recu_idx": "551734",
+    "recu_idx": "551833",
     "announce_sn": null,
-    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551734?p=1&s=12&q=%7B%7D"
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551833?p=2&s=12&q=%7B%7D"
   },
   {
-    "title": "진행중\n방사선직(영상의학팀) 인성검사 합격자 안내 및 AI직무역량검사 응시 안내",
-    "start_dt": "2026-12-20T09:00+09:00",
+    "title": "진행중\n임상병리직(기능검사팀/계약직) 공개채용 최종합격자 안내",
+    "start_dt": "2026-12-21T09:00+09:00",
     "end_dt": null,
     "dday": "D-1",
     "status": "진행중",
-    "recu_idx": "551718",
+    "recu_idx": "551832",
     "announce_sn": null,
-    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551718?p=1&s=12&q=%7B%7D"
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551832?p=2&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n임상병리직(진단검사의학팀/계약직) 공개채용 최종합격자 안내",
+    "start_dt": "2026-12-21T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-1",
+    "status": "진행중",
+    "recu_idx": "551831",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551831?p=2&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n사무직(고객행복팀/계약직) 공개채용 최종합격자 안내",
+    "start_dt": "2026-12-21T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-1",
+    "status": "진행중",
+    "recu_idx": "551830",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551830?p=2&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n사무직(연구전략팀/계약직) 인성검사 합격자 안내",
+    "start_dt": "2026-12-21T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-1",
+    "status": "진행중",
+    "recu_idx": "551828",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551828?p=2&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n내시경실간호사(간호행정교육팀/계약직) 공개채용",
+    "start_dt": "2026-12-21T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-1",
+    "status": "진행중",
+    "recu_idx": "551738",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551738?p=2&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n간호직(평생건강증진팀/계약직) 인성검사 합격자 안내",
+    "start_dt": "2026-12-22T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-2",
+    "status": "진행중",
+    "recu_idx": "551829",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551829?p=2&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n정보관리직(정보전략팀) 인성검사 합격자 안내",
+    "start_dt": "2026-12-22T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-2",
+    "status": "진행중",
+    "recu_idx": "551827",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551827?p=3&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n환경기사직(시설팀) 인성검사 합격자 안내",
+    "start_dt": "2026-12-22T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-2",
+    "status": "진행중",
+    "recu_idx": "551817",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551817?p=3&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n사무직(외래원무팀/계약직) 인성검사 합격자 안내",
+    "start_dt": "2026-12-22T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-2",
+    "status": "진행중",
+    "recu_idx": "551776",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551776?p=3&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n2027년도 신규간호사 공개채용 최종 합격자 안내",
+    "start_dt": "2026-12-30T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-10",
+    "status": "진행중",
+    "recu_idx": "551590",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551590?p=3&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n2027년도 정규약사 공개채용 최종합격자 안내",
+    "start_dt": "2027-02-27T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-69",
+    "status": "진행중",
+    "recu_idx": "551421",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/551421?p=3&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n사회사업직(사회사업팀/수련과정) 공개채용 최종합격자 안내",
+    "start_dt": "2027-02-27T09:00+09:00",
+    "end_dt": null,
+    "dday": "D-69",
+    "status": "진행중",
+    "recu_idx": "550540",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/550540?p=3&s=12&q=%7B%7D"
+  },
+  {
+    "title": "진행중\n채용 서류 반환에 관한 안내",
+    "start_dt": "2026-12-20T09:00+09:00",
+    "end_dt": null,
+    "dday": null,
+    "status": "진행중",
+    "recu_idx": "466296",
+    "announce_sn": null,
+    "detail_url": "https://www.cmcseoul.or.kr/page/board/recruit/466296?p=3&s=12&q=%7B%7D"
   }
 ]
