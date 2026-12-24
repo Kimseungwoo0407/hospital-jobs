@@ -1,10 +1,18 @@
 [
   {
+    "title": "[계약직] 전담간호팀 산부인과 간호사 채용",
+    "period_text": "2026-12-23 11:00 ~ 2026-12-29 23:59",
+    "start_dt": "2026-12-23T11:00:00+09:00",
+    "end_dt": "2026-12-29T23:59:00+09:00",
+    "status_text": "D-5",
+    "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1526"
+  },
+  {
     "title": "[정규직] 2027년 신입 약사 채용",
     "period_text": "2026-12-22 11:00 ~ 2027-01-04 11:01",
     "start_dt": "2026-12-22T11:00:00+09:00",
     "end_dt": "2027-01-04T11:01:00+09:00",
-    "status_text": "D-12",
+    "status_text": "D-11",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1525"
   },
   {
@@ -12,7 +20,7 @@
     "period_text": "2026-12-21 08:00 ~ 2027-01-04 11:01",
     "start_dt": "2026-12-21T08:00:00+09:00",
     "end_dt": "2027-01-04T11:01:00+09:00",
-    "status_text": "D-12",
+    "status_text": "D-11",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1524"
   },
   {
@@ -20,7 +28,7 @@
     "period_text": "2026-12-21 08:00 ~ 2026-12-30 11:01",
     "start_dt": "2026-12-21T08:00:00+09:00",
     "end_dt": "2026-12-30T11:01:00+09:00",
-    "status_text": "D-7",
+    "status_text": "D-6",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1523"
   },
   {
@@ -28,15 +36,7 @@
     "period_text": "2026-12-18 11:00 ~ 2026-12-27 23:59",
     "start_dt": "2026-12-18T11:00:00+09:00",
     "end_dt": "2026-12-27T23:59:00+09:00",
-    "status_text": "D-4",
+    "status_text": "D-3",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1522"
-  },
-  {
-    "title": "[계약직] 영상의학팀 방사선사 채용",
-    "period_text": "2026-12-17 08:00 ~ 2026-12-23 23:59",
-    "start_dt": "2026-12-17T08:00:00+09:00",
-    "end_dt": "2026-12-23T23:59:00+09:00",
-    "status_text": "D-Day",
-    "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1521"
   }
 ]
