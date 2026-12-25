@@ -4,7 +4,7 @@
     "period_text": "2026-12-23 11:00 ~ 2026-12-29 23:59",
     "start_dt": "2026-12-23T11:00:00+09:00",
     "end_dt": "2026-12-29T23:59:00+09:00",
-    "status_text": "D-5",
+    "status_text": "D-4",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1526"
   },
   {
@@ -12,7 +12,7 @@
     "period_text": "2026-12-22 11:00 ~ 2027-01-04 11:01",
     "start_dt": "2026-12-22T11:00:00+09:00",
     "end_dt": "2027-01-04T11:01:00+09:00",
-    "status_text": "D-11",
+    "status_text": "D-10",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1525"
   },
   {
@@ -20,7 +20,7 @@
     "period_text": "2026-12-21 08:00 ~ 2027-01-04 11:01",
     "start_dt": "2026-12-21T08:00:00+09:00",
     "end_dt": "2027-01-04T11:01:00+09:00",
-    "status_text": "D-11",
+    "status_text": "D-10",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1524"
   },
   {
@@ -28,7 +28,7 @@
     "period_text": "2026-12-21 08:00 ~ 2026-12-30 11:01",
     "start_dt": "2026-12-21T08:00:00+09:00",
     "end_dt": "2026-12-30T11:01:00+09:00",
-    "status_text": "D-6",
+    "status_text": "D-5",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1523"
   },
   {
@@ -36,7 +36,7 @@
     "period_text": "2026-12-18 11:00 ~ 2026-12-27 23:59",
     "start_dt": "2026-12-18T11:00:00+09:00",
     "end_dt": "2026-12-27T23:59:00+09:00",
-    "status_text": "D-3",
+    "status_text": "D-2",
     "detail_url": "https://www.kuh.ac.kr/m/recruit/apply/noticeView.do?anc_seq=1522"
   }
 ]
