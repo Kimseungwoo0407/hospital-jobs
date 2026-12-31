@@ -3,68 +3,14 @@
     "title": "간호국 간호사 (인공신장센터)(임시직)",
     "start_dt": "2026-12-18T00:00+09:00",
     "end_dt": "2026-12-31T23:59+09:00",
-    "dday": "D-2",
-    "dday_to_start": "D+11",
-    "dday_to_end": "D-2",
+    "dday": "D-0",
+    "dday_to_start": "D+13",
+    "dday_to_end": "D-0",
     "phase": "open",
     "status": "접수중",
     "recu_idx": "137858",
     "announce_sn": "137858",
     "detail_url": "https://hyumc.recruiter.co.kr/career/jobs/137858",
-    "tags": [
-      "임시직",
-      "일반채용",
-      "신입"
-    ]
-  },
-  {
-    "title": "통합진료지원부 진료과지원파트 전담간호사 (임시직)",
-    "start_dt": "2026-12-17T00:00+09:00",
-    "end_dt": "2026-12-30T23:59+09:00",
-    "dday": "D-1",
-    "dday_to_start": "D+12",
-    "dday_to_end": "D-1",
-    "phase": "open",
-    "status": "접수중",
-    "recu_idx": "137803",
-    "announce_sn": "137803",
-    "detail_url": "https://hyumc.recruiter.co.kr/career/jobs/137803",
-    "tags": [
-      "임시직",
-      "일반채용",
-      "신입"
-    ]
-  },
-  {
-    "title": "재활의학과 소아 작업치료사 (임시직)",
-    "start_dt": "2026-12-17T00:00+09:00",
-    "end_dt": "2026-12-30T23:59+09:00",
-    "dday": "D-1",
-    "dday_to_start": "D+12",
-    "dday_to_end": "D-1",
-    "phase": "open",
-    "status": "접수중",
-    "recu_idx": "137800",
-    "announce_sn": "137800",
-    "detail_url": "https://hyumc.recruiter.co.kr/career/jobs/137800",
-    "tags": [
-      "임시직",
-      "일반채용",
-      "신입"
-    ]
-  },
-  {
-    "title": "재활의학과 소아 물리치료사 (임시직)",
-    "start_dt": "2026-12-17T00:00+09:00",
-    "end_dt": "2026-12-30T23:59+09:00",
-    "dday": "D-1",
-    "dday_to_start": "D+12",
-    "dday_to_end": "D-1",
-    "phase": "open",
-    "status": "접수중",
-    "recu_idx": "137798",
-    "announce_sn": "137798",
-    "detail_url": "https://hyumc.recruiter.co.kr/career/jobs/137798",
     "tags": [
       "임시직",
       "일반채용",
