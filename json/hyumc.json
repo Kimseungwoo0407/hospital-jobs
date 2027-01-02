@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "title": "통합진료지원부 진료과지원파트 전담간호사 (임시직)",
+    "start_dt": "2027-01-01T00:00+09:00",
+    "end_dt": "2027-01-14T23:59+09:00",
+    "dday": "D-12",
+    "dday_to_start": "D+1",
+    "dday_to_end": "D-12",
+    "phase": "open",
+    "status": "접수중",
+    "recu_idx": "139120",
+    "announce_sn": "139120",
+    "detail_url": "https://hyumc.recruiter.co.kr/career/jobs/139120",
+    "tags": [
+      "임시직",
+      "일반채용",
+      "신입"
+    ]
+  },
+  {
+    "title": "진료협력팀 간호사 (임시직)",
+    "start_dt": "2027-01-01T00:00+09:00",
+    "end_dt": "2027-01-14T23:59+09:00",
+    "dday": "D-12",
+    "dday_to_start": "D+1",
+    "dday_to_end": "D-12",
+    "phase": "open",
+    "status": "접수중",
+    "recu_idx": "139116",
+    "announce_sn": "139116",
+    "detail_url": "https://hyumc.recruiter.co.kr/career/jobs/139116",
+    "tags": [
+      "임시직",
+      "일반채용",
+      "신입"
+    ]
+  }
+]
